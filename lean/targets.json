@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-132921-5708-TwoGroupFiniteSubgroupsClassTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "076cd6e24df69c49a6119f466f4e60dda03fa2e65aa8ec7246d172216a0569bd",
+      "source": {
+        "revision": "cf4df1de2b0dbe6bbfe798cc0e6b7e6d2443c374",
+        "path": "README.md",
+        "sha256": "0553a0b9ea64959cf5226b2fcd4598dcf31b5e48f164abb3273f78b681fa4af2",
+        "authors": [
+          "D. V. Lytkina"
+        ],
+        "locator": "ConjectureBench, kourovka-main-18-061, statement.text, second sentence read with the first",
+        "prior_credit": "D. V. Lytkina proved the stronger class-two conclusion in Theorem 1 of her 2011 paper. This is the case recorded in the second sentence of Kourovka Problem 18.61."
+      },
+      "reading": {
+        "en": {
+          "statement": "A $2$-group is nilpotent if every finite subgroup is nilpotent of class at most $2$.",
+          "title": "Nilpotence of 2-groups whose finite subgroups have class at most two",
+          "value": "This records the published positive case at the preceding class bound, providing a precise comparison for the question at class three."
+        },
+        "zh": {
+          "statement": "若一个二群的每个有限子群都幂零且幂零类至多为二，则这个二群幂零。",
+          "title": "有限子群的幂零类至多为二时，二群的幂零性",
+          "value": "记录已有书面证明的二类特例，明确它和三类问题之间的区别。"
+        }
+      }
+    }
+  }
 }
