@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "076cd6e24df69c49a6119f466f4e60dda03fa2e65aa8ec7246d172216a0569bd",
-      "source": {
-        "revision": "cf4df1de2b0dbe6bbfe798cc0e6b7e6d2443c374",
-        "path": "README.md",
-        "sha256": "0553a0b9ea64959cf5226b2fcd4598dcf31b5e48f164abb3273f78b681fa4af2",
-        "authors": [
-          "D. V. Lytkina"
-        ],
-        "locator": "ConjectureBench, kourovka-main-18-061, statement.text, second sentence read with the first",
-        "prior_credit": "D. V. Lytkina proved the stronger class-two conclusion in Theorem 1 of her 2011 paper. This is the case recorded in the second sentence of Kourovka Problem 18.61."
-      },
       "reading": {
         "en": {
           "statement": "A $2$-group is nilpotent if every finite subgroup is nilpotent of class at most $2$.",
@@ -35,7 +23,43 @@
           "title": "有限子群的幂零类至多为二时，二群的幂零性",
           "value": "记录已有书面证明的二类特例，明确它和三类问题之间的区别。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The trivial subgroup and the group itself when finite are included. There is no assumed bound on element orders, and the ambient group need not be locally finite or finitely generated.",
+        "correspondence": {
+          "conclusion": "A $2$-group is nilpotent if every finite subgroup is nilpotent of class at most $2$.",
+          "correspondence": "The premise quantifies over every finite subgroup and requires both nilpotence and a class at most two. Requiring nilpotence explicitly avoids the default numerical class for nonnilpotent groups. The conclusion is Group.IsNilpotent G.",
+          "definitions": "A 2-group has element orders that are powers of two. A nilpotent group's class is the least step at which its upper central series reaches the whole group.",
+          "hypotheses": "The order of every element of $G$ is a power of two. For every finite subgroup $H$ of $G$, the upper central series of $H$ reaches $H$ by step $2$.",
+          "reviewer": "site-review-4HDw5Jvo43M89S_TBSlb80w593vgxReushaA9LgREBI",
+          "scope": "The bound two is imposed on finite subgroups only. The conclusion asks for nilpotence of the group with no specified bound.",
+          "source_statement": "Is a 2-group nilpotent if all its finite subgroups are nilpotent of class at most 3?\nThis is true if 3 is replaced by 2."
+        },
+        "dependencies": "Mathlib IsPGroup, Group.IsNilpotent, Group.nilpotencyClass, Subgroup and Finite.",
+        "domains": "All groups, including infinite groups, and all finite subgroups with their induced group structures.",
+        "evidence": {
+          "audit_sha256": "9ebb66419f55d1c58cf4f74ec044ec5bd5347b788f1bb1be9cc12ac00b223b1d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "343627339311e75d89e75af7e558b6262db237d3a07b1646ce9b1a689de6cdf1"
+        },
+        "nonvacuity": "An infinite direct sum of groups of order two satisfies the assumptions. The dihedral group of order eight is a nonabelian example.",
+        "preparer": "site-publication-cf4df1de2b0dbe6bbfe798cc0e6b7e6d2443c374",
+        "reviewer": "site-review-4HDw5Jvo43M89S_TBSlb80w593vgxReushaA9LgREBI",
+        "source_sha256": "0553a0b9ea64959cf5226b2fcd4598dcf31b5e48f164abb3273f78b681fa4af2",
+        "target_digest": "076cd6e24df69c49a6119f466f4e60dda03fa2e65aa8ec7246d172216a0569bd"
+      },
+      "source": {
+        "authors": [
+          "D. V. Lytkina"
+        ],
+        "locator": "ConjectureBench, kourovka-main-18-061, statement.text, second sentence read with the first",
+        "path": "README.md",
+        "prior_credit": "D. V. Lytkina proved the stronger class-two conclusion in Theorem 1 of her 2011 paper. This is the case recorded in the second sentence of Kourovka Problem 18.61.",
+        "revision": "cf4df1de2b0dbe6bbfe798cc0e6b7e6d2443c374",
+        "sha256": "0553a0b9ea64959cf5226b2fcd4598dcf31b5e48f164abb3273f78b681fa4af2"
+      },
+      "state": "ready",
+      "target_digest": "076cd6e24df69c49a6119f466f4e60dda03fa2e65aa8ec7246d172216a0569bd"
     }
   }
 }
