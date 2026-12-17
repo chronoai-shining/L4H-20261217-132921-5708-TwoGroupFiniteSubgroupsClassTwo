@@ -1,4 +1,5 @@
-import Mathlib
+import Mathlib.Algebra.Group.Subgroup.Pointwise
+import Mathlib.Algebra.Group.Pointwise.Set.Finite
 import LytkinaProof.ClassTwo
 
 open scoped Pointwise commutatorElement

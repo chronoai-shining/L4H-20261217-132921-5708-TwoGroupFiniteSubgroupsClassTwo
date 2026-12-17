@@ -1,3 +1,4 @@
+import Mathlib.Data.Fin.VecNotation
 import LytkinaProof.InvolutionClassTwo
 import LytkinaProof.FiniteQuotients
 import LytkinaProof.RulesChecked
