@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "2-group",
+      "id": "group",
+      "lean_fragment": "IsPGroup 2 G",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "all its finite subgroups are nilpotent of class at most 3?\nThis is true if 3 is replaced by 2.",
+      "id": "finite",
+      "lean_fragment": "∀ H : Subgroup G, Finite H →\n      Group.IsNilpotent H ∧ Group.nilpotencyClass H ≤ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "nilpotent of class",
+      "id": "nilpotence",
+      "lean_fragment": "Group.IsNilpotent H",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3 is replaced by 2",
+      "id": "class",
+      "lean_fragment": "Group.nilpotencyClass H ≤ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2-group nilpotent",
+      "id": "whole",
+      "lean_fragment": "Group.IsNilpotent G",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-cf4df1de2b0dbe6bbfe798cc0e6b7e6d2443c374",
+  "reading": {
+    "en": {
+      "contribution": "This records the published positive case at the preceding class bound, providing a precise comparison for the question at class three.",
+      "credit": "D. V. Lytkina proved the stronger class-two conclusion in Theorem 1 of her 2011 paper. This is the case recorded in the second sentence of Kourovka Problem 18.61.",
+      "motivation": "What positive result is available before increasing the bound from two to three?",
+      "statement": "A $2$-group is nilpotent if every finite subgroup is nilpotent of class at most $2$.",
+      "title": "Nilpotence of 2-groups whose finite subgroups have class at most two"
+    },
+    "zh": {
+      "contribution": "记录已有书面证明的二类特例，明确它和三类问题之间的区别。",
+      "credit": "D. V. Lytkina 在 2011 年论文的定理 1 中证明了更强的结论，即全群的幂零类也至多为二。《考罗夫卡笔记》第 18.61 题第二句记录了这个特例。",
+      "motivation": "把幂零类的上限从二提高到三以前，已有的肯定结论是什么？",
+      "statement": "若一个二群的每个有限子群都幂零且幂零类至多为二，则这个二群幂零。",
+      "title": "有限子群的幂零类至多为二时，二群的幂零性"
+    }
+  },
+  "repository": "lean4human/L4H-20261217-132921-5708-TwoGroupFiniteSubgroupsClassTwo",
+  "review_scope": {
+    "boundary_cases": "The trivial subgroup and the group itself when finite are included. There is no assumed bound on element orders, and the ambient group need not be locally finite or finitely generated.",
+    "correspondence": {
+      "conclusion": "A $2$-group is nilpotent if every finite subgroup is nilpotent of class at most $2$.",
+      "correspondence": "The premise quantifies over every finite subgroup and requires both nilpotence and a class at most two. Requiring nilpotence explicitly avoids the default numerical class for nonnilpotent groups. The conclusion is Group.IsNilpotent G.",
+      "definitions": "A 2-group has element orders that are powers of two. A nilpotent group's class is the least step at which its upper central series reaches the whole group.",
+      "hypotheses": "The order of every element of $G$ is a power of two. For every finite subgroup $H$ of $G$, the upper central series of $H$ reaches $H$ by step $2$.",
+      "reviewer": "site-review-4HDw5Jvo43M89S_TBSlb80w593vgxReushaA9LgREBI",
+      "scope": "The bound two is imposed on finite subgroups only. The conclusion asks for nilpotence of the group with no specified bound.",
+      "source_statement": "Is a 2-group nilpotent if all its finite subgroups are nilpotent of class at most 3?\nThis is true if 3 is replaced by 2."
+    },
+    "dependencies": "Mathlib IsPGroup, Group.IsNilpotent, Group.nilpotencyClass, Subgroup and Finite.",
+    "domains": "All groups, including infinite groups, and all finite subgroups with their induced group structures.",
+    "nonvacuity": "An infinite direct sum of groups of order two satisfies the assumptions. The dihedral group of order eight is a nonabelian example.",
+    "preparer": "site-publication-cf4df1de2b0dbe6bbfe798cc0e6b7e6d2443c374",
+    "reviewer": "site-review-4HDw5Jvo43M89S_TBSlb80w593vgxReushaA9LgREBI",
+    "source_sha256": "0553a0b9ea64959cf5226b2fcd4598dcf31b5e48f164abb3273f78b681fa4af2",
+    "target_digest": "076cd6e24df69c49a6119f466f4e60dda03fa2e65aa8ec7246d172216a0569bd"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "D. V. Lytkina"
+    ],
+    "locator": "ConjectureBench, kourovka-main-18-061, statement.text, second sentence read with the first",
+    "path": "README.md",
+    "prior_credit": "D. V. Lytkina proved the stronger class-two conclusion in Theorem 1 of her 2011 paper. This is the case recorded in the second sentence of Kourovka Problem 18.61.",
+    "revision": "cf4df1de2b0dbe6bbfe798cc0e6b7e6d2443c374",
+    "sha256": "0553a0b9ea64959cf5226b2fcd4598dcf31b5e48f164abb3273f78b681fa4af2"
+  },
+  "source_digest": "0553a0b9ea64959cf5226b2fcd4598dcf31b5e48f164abb3273f78b681fa4af2",
+  "sources": {
+    "README.md": {
+      "sha256": "0553a0b9ea64959cf5226b2fcd4598dcf31b5e48f164abb3273f78b681fa4af2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.GroupTheory.PGroup\nimport Mathlib.GroupTheory.Nilpotent\n\ndef wishpool_target_prop : Prop :=\n  ∀ (G : Type*) [Group G], IsPGroup 2 G →\n    (∀ H : Subgroup G, Finite H →\n      Group.IsNilpotent H ∧ Group.nilpotencyClass H ≤ 2) →\n    Group.IsNilpotent G",
+    "state": "preparing",
+    "target_digest": "076cd6e24df69c49a6119f466f4e60dda03fa2e65aa8ec7246d172216a0569bd"
+  },
+  "target_id": "proposition"
+}
